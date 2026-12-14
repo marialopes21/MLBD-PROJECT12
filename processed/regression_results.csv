@@ -1,0 +1,6 @@
+Model,MAE,RMSE
+Global-median baseline,0.9927,1.7462
+User-mean baseline,1.0486,1.6737
+User-and-product Ridge Regression,1.0552,1.3515
+Product-average baseline,1.1264,1.4672
+Global-mean baseline,1.207,1.4375
